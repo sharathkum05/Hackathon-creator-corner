@@ -12,6 +12,14 @@ __pycache__/
 .env.local
 .env.*.local
 
+# Python virtual environment
+.venv/
+venv/
+
+# Google OAuth credentials (SECURITY SENSITIVE)
+credentials.json
+token.json
+
 # IDE
 .vscode/
 .idea/
